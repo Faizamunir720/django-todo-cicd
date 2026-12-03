@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        REPO_URL = 'https://github.com/<your-username>/django-todo-cicd.git'
+         REPO_URL = 'https://github.com/Faizamunir720/django-todo-cicd.git'
     }
 
     parameters {
